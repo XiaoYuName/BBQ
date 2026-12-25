@@ -1,0 +1,5 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Unity YAML uses ordinary three-way merging. Review conflicts instead of
+# concatenating serialized fields or duplicate Addressables entries.

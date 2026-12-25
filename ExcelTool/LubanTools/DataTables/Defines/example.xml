@@ -1,0 +1,7 @@
+<module name="">
+  <bean name="ExampleConfig">
+    <var name="Id" type="int" />
+    <var name="Label" type="string" />
+  </bean>
+  <table name="TbExampleConfig" value="ExampleConfig" input="example.json" index="Id" />
+</module>

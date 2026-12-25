@@ -1,0 +1,10 @@
+{
+  "runtime.version": "Lua 5.3",
+  "runtime.path": [
+    "Assets/Scripts/Lua/?.lua",
+    "Assets/Scripts/Lua/?/init.lua"
+  ],
+  "diagnostics.globals": ["CS", "typeof", "xlua"],
+  "workspace.ignoreDir": ["Library", "Temp", "Logs", "Build", "Assets/XLua", "Assets/Plugins", "Assets/AddressableAssets"],
+  "workspace.checkThirdParty": false
+}

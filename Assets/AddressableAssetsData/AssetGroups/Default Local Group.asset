@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Default Local Group
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Default Local Group
+  m_GUID: 6c9c19c36cac84749bc3ebd1b4789810
+  m_SerializeEntries:
+  - m_GUID: 0776a0a8248397f41b5b6ac08cdb4d0a
+    m_Address: Assets/AddressableAssets/Local/Lua/Core/EventBus.lua.txt
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - lua
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 267790ffb19c83240b2a9a76961703d4
+    m_Address: Assets/AddressableAssets/Remote/Configs/Audio/AudioConfiguration.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2ed008a0a6187d6488cb24dedb446c94
+    m_Address: Assets/AddressableAssets/Local/Lua/UI/Base/UIBase.lua.txt
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - lua
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4ea25540cc73f4f4b8b22fb3aeb097e6
+    m_Address: Assets/AddressableAssets/Remote/Configs/Audio/XMixer.mixer
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 68d18caaabe57144da4baff20ba631f7
+    m_Address: Assets/AddressableAssets/Local/Lua/Game/ExamplePanel.lua.txt
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - lua
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7637b0a8a015566479db40d0eb13084a
+    m_Address: Assets/AddressableAssets/Remote/Configs/LubanJson/tbexampleconfig.json
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 76a26435de58ecf4db843185fd48d11c
+    m_Address: Assets/AddressableAssets/Local/Lua/UI/Base/UnityObject.lua.txt
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - lua
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b46a43107c906fc409fb054e5c5f155e
+    m_Address: Assets/AddressableAssets/Local/Lua/Core/Class.lua.txt
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - lua
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b861ff43f12884345abfa7e821bccb58
+    m_Address: Assets/AddressableAssets/Local/Lua/Game/ExampleBehaviour.lua.txt
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - lua
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d0acc6bc0317534409cacc7f1e336c2c
+    m_Address: Assets/AddressableAssets/Remote/Configs/LubanJson/tbuipagedata.json
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d7c0a27ebe8acaa45a525ecf423bf1bf
+    m_Address: Assets/AddressableAssets/Local/Lua/UI/UISystem.lua.txt
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - lua
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e6ad268f9cfe6e24587cbc828ca8a491
+    m_Address: Assets/AddressableAssets/Local/Lua/Main.lua.txt
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - lua
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e89236724e3027c4ebeab4e148393fea
+    m_Address: Assets/AddressableAssets/Remote/Prefabs/AudioItem/MusicSource.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 16e42000d8ee199428f26216c3eb2c2e, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: ca9cbfd3cc43c1b45b0b08da7ca6a01a, type: 2}
+    - {fileID: 11400000, guid: fdea5628b4a4fc84d97951a904d9eb27, type: 2}
