@@ -1,0 +1,17 @@
+<module name="">
+  <enum name="UIParentLayer">
+    <var name="UIPanel" value="0" comment="普通界面层" />
+    <var name="UIDialogue" value="1" comment="对话层" />
+    <var name="UIPop" value="2" comment="弹窗层" />
+    <var name="UITop" value="3" comment="顶层" />
+  </enum>
+  <bean name="UIPageData">
+    <var name="PageID" type="string" comment="界面唯一 ID" />
+    <var name="PagePath" type="string" comment="预制体完整 Addressables 地址" />
+    <var name="UIParent" type="UIParentLayer" comment="UI 子层级" />
+    <var name="isTween" type="bool" comment="默认动画" />
+    <var name="isMouseRightHide" type="bool" comment="取消输入关闭" />
+    <var name="Description" type="string" comment="界面说明" />
+  </bean>
+  <table name="TbUIPageData" value="UIPageData" input="UIPageData.xlsx" index="PageID" />
+</module>
